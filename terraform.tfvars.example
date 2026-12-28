@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and adjust as needed.
+aws_region   = "us-east-1"
+project_name = "free-tier-lab"
+
+# Optional: pin your laptop IP instead of auto-detecting it.
+# my_ip_cidr = "203.0.113.10/32"
